@@ -18,20 +18,22 @@ No curso de Engenharia de Computação, o TCC se chama **Projeto de Graduação*
 
 Há um arquivo principal para cada tipo de trabalho:
 
-| Arquivo principal | Pasta de conteúdo | Exemplo fictício |
-|---|---|---|
-| `tcc-cientifico.tex` | `cientifico/` | heurística para o problema da mochila multidimensional |
-| `tcc-tecnologico.tex` | `tecnologico/` | sistema web para agendamento de monitorias |
+| Arquivo principal     | Pasta de conteúdo | Exemplo fictício                                       |
+| --------------------- | ----------------- | ------------------------------------------------------ |
+| `tcc-cientifico.tex`  | `cientifico/`     | heurística para o problema da mochila multidimensional |
+| `tcc-tecnologico.tex` | `tecnologico/`    | sistema web para agendamento de monitorias             |
 
 A escolha depende da modalidade prevista nas normas de cada curso:
 
-| Curso | Modalidade | Modelo |
-|---|---|---|
-| Ciência da Computação | Projeto científico | `tcc-cientifico.tex` |
-| Ciência da Computação | Projeto tecnológico | `tcc-tecnologico.tex` |
-| Engenharia de Computação | Projeto de Pesquisa Científica | `tcc-cientifico.tex` |
-| Engenharia de Computação | Projeto de software | `tcc-tecnologico.tex` |
+| Curso                    | Modalidade                                          | Modelo                                                                              |
+| ------------------------ | --------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Ciência da Computação    | Projeto científico                                  | `tcc-cientifico.tex`                                                                |
+| Ciência da Computação    | Projeto tecnológico                                 | `tcc-tecnologico.tex`                                                               |
+| Engenharia de Computação | Projeto de Pesquisa Científica                      | `tcc-cientifico.tex`                                                                |
+| Engenharia de Computação | Projeto de software                                 | `tcc-tecnologico.tex`                                                               |
 | Engenharia de Computação | Projeto de hardware ou Projeto Técnico Profissional | `tcc-tecnologico.tex`, adaptado conforme a caixa de orientação no fim da Introdução |
+
+A divisão e os nomes dos capítulos em `tcc-cientifico.tex` e `tcc-tecnologico.tex` são uma sugestão, baseada na estrutura mais comum em cada tipo de trabalho. Cada trabalho tem suas particularidades. Por isso, defina com o seu orientador a divisão e os títulos mais adequados ao seu tema: capítulos podem ser unidos, divididos, renomeados ou suprimidos. O que não pode faltar são a Introdução, o desenvolvimento do trabalho e as Considerações Finais (ou Conclusão), como pede a NBR 14724.
 
 Escolha um deles e apague o outro arquivo principal e a outra pasta. As pastas `config/`, `comum/`, `figuras/` e `codigos/` e o arquivo `referencias.bib` servem aos dois.
 
@@ -42,6 +44,15 @@ Escolha um deles e apague o outro arquivo principal e a outra pasta. As pastas `
 3. Substitua o texto de exemplo pelo seu, capítulo por capítulo.
 4. Declare as siglas em `siglas.tex` e as referências em `referencias.bib`.
 5. Na versão entregue à banca, desligue as caixas de orientação (veja abaixo).
+
+## Guias de escrita
+
+A pasta `guia/` traz dois guias que explicam o papel de cada capítulo, o que ele deve conter, o que evitar e como revisar o texto:
+
+* [Guia de escrita de trabalhos de pesquisa](guia/guia-escrita-cientifica.md), para o modelo científico;
+* [Guia de escrita de trabalhos tecnológicos](guia/guia-escrita-tecnologica.md), para o modelo tecnológico.
+
+As caixas de orientação de cada capítulo resumem o que é o capítulo e as perguntas que ele deve responder e indicam a seção correspondente do guia.
 
 ## Monografia ou artigo
 
@@ -96,18 +107,18 @@ codigos/                  códigos incluídos com \lstinputlisting
 
 ## Comandos mais usados
 
-| Para | Use |
-|---|---|
-| Citar com o autor na frase | `\textcite{chave}` → Silva (2020) |
-| Citar entre parênteses | `\cite{chave}` → (Silva, 2020) |
-| Citar com página | `\cite[15]{chave}` → (Silva, 2020, p. 15) |
-| Referência cruzada | `\cref{rotulo}` ou `\Cref{rotulo}` → Figura 3, Tabela 2, Capítulo 4 |
-| Sigla | `\ac{chave}` (primeira vez por extenso, depois só a sigla) |
-| Fonte de ilustração própria | `\fonteautor` |
-| Fonte de ilustração de terceiros | `\fonte{Adaptado de \textcite{chave}.}` |
-| Citação direta longa | ambiente `citacao` |
-| Alíneas a), b), c) | ambiente `alineas` |
-| Quadro, código, algoritmo | ambientes `quadro`, `codigo` e `algoritmo` |
+| Para                             | Use                                                                 |
+| -------------------------------- | ------------------------------------------------------------------- |
+| Citar com o autor na frase       | `\textcite{chave}` → Silva (2020)                                   |
+| Citar entre parênteses           | `\cite{chave}` → (Silva, 2020)                                      |
+| Citar com página                 | `\cite[15]{chave}` → (Silva, 2020, p. 15)                           |
+| Referência cruzada               | `\cref{rotulo}` ou `\Cref{rotulo}` → Figura 3, Tabela 2, Capítulo 4 |
+| Sigla                            | `\ac{chave}` (primeira vez por extenso, depois só a sigla)          |
+| Fonte de ilustração própria      | `\fonteautor`                                                       |
+| Fonte de ilustração de terceiros | `\fonte{Adaptado de \textcite{chave}.}`                             |
+| Citação direta longa             | ambiente `citacao`                                                  |
+| Alíneas a), b), c)               | ambiente `alineas`                                                  |
+| Quadro, código, algoritmo        | ambientes `quadro`, `codigo` e `algoritmo`                          |
 
 ## Figuras dos exemplos
 
